@@ -32,5 +32,8 @@ export default defineConfig({
       strict: true,
       deny: ["**/.*"],
     },
+    allowedHosts: [
+      "e4e8e1e5-b6e0-4d6c-930b-524abfa89d2e-00-3c8ka4yjvn3zl.picard.replit.dev"
+    ],
   },
 });
