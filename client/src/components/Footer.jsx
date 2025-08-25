@@ -6,9 +6,9 @@ const footerSections = [
     title: "Company",
     links: [
       { name: "Home", href: "#" },
-      { name: "About Us", href: "#about" },
-      { name: "Services", href: "#services" },
-      { name: "Contact", href: "#contact" }
+      { name: "About Us", href: "#" },
+      { name: "Services", href: "#" },
+      { name: "Contact", href: "#" }
     ]
   },
   {
@@ -48,7 +48,7 @@ export default function Footer() {
               <div className="w-8 h-8 bg-white rounded-full flex items-center justify-center">
                 <CreditCard className="text-teal-primary w-4 h-4" />
               </div>
-              <span className="text-xl font-bold">forex accounting</span>
+              <span className="text-xl font-bold">Forex accounting</span>
             </div>
             <p className="text-teal-100 text-sm">
               Your trusted partner for seamless international transactions and forex card solutions.
@@ -77,7 +77,7 @@ export default function Footer() {
         
         <div className="border-t border-teal-400 pt-8 flex flex-col md:flex-row justify-between items-center">
           <div className="text-sm text-teal-100 mb-4 md:mb-0">
-            Copyright © 2024 forex accounting. Built with <span className="text-pink-300">♥</span> by forex Team.
+            Copyright © 2025 Forex accounting. Built with <span className="text-pink-300"></span> by Forex Accounting Team.
           </div>
           
           <div className="flex space-x-4">

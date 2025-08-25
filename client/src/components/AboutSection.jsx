@@ -1,16 +1,28 @@
-import { CheckCircle, TrendingUp, Users, Award } from "lucide-react";
+import { CheckCircle, Shield, Globe, CreditCard } from "lucide-react";
 
 const benefits = [
   "RBI approved and regulated",
   "Zero markup on currency conversion",
-  "Global acceptance at 40M+ locations",
+  "Global acceptance worldwide",
   "Real-time transaction notifications"
 ];
 
-const stats = [
-  { icon: Users, value: "50K+", label: "Happy Customers" },
-  { icon: TrendingUp, value: "₹500Cr+", label: "Transactions Processed" },
-  { icon: Award, value: "15+", label: "Years Experience" }
+const features = [
+  {
+    icon: Shield,
+    title: "Secure & Protected",
+    description: "Advanced security measures to keep your transactions safe"
+  },
+  {
+    icon: Globe,
+    title: "Global Access",
+    description: "Use your card anywhere around the world with ease"
+  },
+  {
+    icon: CreditCard,
+    title: "Easy Management",
+    description: "Simple loading and tracking through our mobile app"
+  }
 ];
 
 export default function AboutSection() {
@@ -20,7 +32,7 @@ export default function AboutSection() {
         <div className="lg:grid lg:grid-cols-2 lg:gap-16 items-center">
           <div className="mb-12 lg:mb-0">
             <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-6">
-              What is a <span className="text-teal-primary">Forex Card</span> and Why is it Useful?
+              What is a <span className="text-teal-600">Forex Card</span> and Why is it Useful?
             </h2>
             <p className="text-lg text-gray-600 mb-6 leading-relaxed">
               A Forex card is a prepaid travel card that allows you to load multiple foreign currencies 
@@ -36,7 +48,7 @@ export default function AboutSection() {
             <div className="space-y-3 mb-8">
               {benefits.map((benefit, index) => (
                 <div key={index} className="flex items-center">
-                  <CheckCircle className="mr-3 w-5 h-5 text-teal-primary" />
+                  <CheckCircle className="mr-3 w-5 h-5 text-teal-600" />
                   <span className="text-gray-700">{benefit}</span>
                 </div>
               ))}
@@ -45,15 +57,15 @@ export default function AboutSection() {
           
           <div>
             <div className="grid grid-cols-1 gap-6 mb-8">
-              {stats.map((stat, index) => (
+              {features.map((feature, index) => (
                 <div key={index} className="bg-white rounded-2xl p-6 shadow-lg">
                   <div className="flex items-center">
                     <div className="w-12 h-12 bg-teal-100 rounded-xl flex items-center justify-center mr-4">
-                      <stat.icon className="text-teal-primary w-6 h-6" />
+                      <feature.icon className="text-teal-600 w-6 h-6" />
                     </div>
                     <div>
-                      <h3 className="text-2xl font-bold text-gray-900">{stat.value}</h3>
-                      <p className="text-gray-600">{stat.label}</p>
+                      <h3 className="text-xl font-semibold text-gray-900 mb-1">{feature.title}</h3>
+                      <p className="text-gray-600">{feature.description}</p>
                     </div>
                   </div>
                 </div>
@@ -66,7 +78,7 @@ export default function AboutSection() {
                 <li>• Instant card issuance and activation</li>
                 <li>• Competitive exchange rates with live updates</li>
                 <li>• Multi-currency loading and management</li>
-                <li>• 24/7 customer support and assistance</li>
+                <li>• Dedicated customer support and assistance</li>
                 <li>• Secure chip and PIN technology</li>
               </ul>
             </div>

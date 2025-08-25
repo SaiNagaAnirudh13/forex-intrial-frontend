@@ -1,12 +1,10 @@
-import { ArrowRight } from "lucide-react";
-
 const cardOptions = [
   {
     name: "Travel",
     gradient: "from-green-400 to-teal-400",
-    cardNumber: "1234 5678 9123",
-    holderName: "JOHN DOE",
-    brand: "VISA",
+    cardNumber: "XXXX XXXX XXXX XXXX",
+    holderName: "XXXX XXXX ",
+    brand: "CARD NAME",
     description: "Perfect for leisure travelers with basic international transaction needs and competitive rates.",
     features: [
       "Only Your Current to USD, EUR, GBP",
@@ -17,9 +15,9 @@ const cardOptions = [
   {
     name: "Business",
     gradient: "from-purple-400 to-pink-400",
-    cardNumber: "2345 6789 0123", 
-    holderName: "JANE SMITH",
-    brand: "MC",
+    cardNumber: "XXXX XXXX XXXX XXXX", 
+    holderName: "XXXX XXXX ",
+    brand: "CARD NAME",
     description: "Designed for business travelers with enhanced limits, priority support, and global acceptance.",
     features: [
       "Your Current to USD, EUR, CNY",
@@ -31,9 +29,9 @@ const cardOptions = [
   {
     name: "Premium",
     gradient: "from-gray-800 to-black",
-    cardNumber: "3456 7890 1234",
-    holderName: "ALEX JOHNSON", 
-    brand: "AMEX",
+    cardNumber: "XXXX XXXX XXXX XXXX",
+    holderName: "XXXX XXXX ",
+    brand: "CARD NAME",
     description: "Premium card for frequent travelers with exclusive benefits, concierge service, and VIP treatment.",
     features: [
       "Accept All Currency",
@@ -49,7 +47,7 @@ export default function CardOptionsSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
-            The Forex Card <span className="text-teal-primary">Options</span>
+            The Forex Card <span className="text-teal-600">Options</span>
           </h2>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
             Choose from our range of forex cards designed to meet different travel and business needs. 
@@ -63,13 +61,13 @@ export default function CardOptionsSection() {
               key={index}
               className={`rounded-3xl p-8 text-center relative ${
                 option.isPopular 
-                  ? 'bg-teal-primary text-white transform scale-105' 
+                  ? 'bg-teal-600 text-white transform scale-105' 
                   : 'bg-gray-50'
               }`}
               data-testid={`card-option-${option.name.toLowerCase()}`}
             >
               {option.isPopular && (
-                <div className="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-white text-teal-primary px-4 py-2 rounded-full text-sm font-semibold">
+                <div className="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-white text-teal-600 px-4 py-2 rounded-full text-sm font-semibold">
                   Most Popular
                 </div>
               )}
@@ -98,35 +96,16 @@ export default function CardOptionsSection() {
                 {option.description}
               </p>
               
-              <ul className={`text-left text-sm mb-8 space-y-2 ${option.isPopular ? 'text-teal-100' : 'text-gray-600'}`}>
+              <ul className={`text-left text-sm space-y-2 ${option.isPopular ? 'text-teal-100' : 'text-gray-600'}`}>
                 {option.features.map((feature, featureIndex) => (
-                  <li key={featureIndex}>{feature}</li>
+                  <li key={featureIndex} className="flex items-start">
+                    <span className="mr-2">•</span>
+                    <span>{feature}</span>
+                  </li>
                 ))}
               </ul>
-              
-              <button 
-                className={`w-full font-medium transition-colors ${
-                  option.isPopular 
-                    ? 'bg-white text-teal-primary hover:bg-gray-50' 
-                    : 'bg-teal-primary hover:bg-teal-secondary text-white'
-                } px-8 py-3 rounded-full`}
-                data-testid={`button-get-started-${option.name.toLowerCase()}`}
-              >
-                Get Started
-              </button>
             </div>
           ))}
-        </div>
-        
-        <div className="text-center mt-12">
-          <p className="text-gray-600 mb-4">Get More Special Offer</p>
-          <a 
-            href="#contact" 
-            className="text-teal-primary hover:text-teal-secondary font-medium inline-flex items-center"
-            data-testid="link-contact-special-offer"
-          >
-            Contact Us <ArrowRight className="ml-1 w-4 h-4" />
-          </a>
         </div>
       </div>
     </section>
